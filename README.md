@@ -8,6 +8,10 @@ _Biblica® Open Igbo Contemporary Bible 2020_ © 1980, 1988, 2019, 2020 [Biblica
 
 This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) license.
 
+## Audio
+
+© 2022 Biblica, Inc.; Davar Partners International; and Hosanna. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.

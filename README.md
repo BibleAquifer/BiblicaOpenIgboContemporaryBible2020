@@ -12,6 +12,8 @@ This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/l
 
 © 2022 Biblica, Inc.; Davar Partners International; and Hosanna. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
 
+Verse timings for JAS 2-4 were created by forced alignment with [Cis-Labs/omniasr-ctc-300m-forced-aligner](https://huggingface.co/Cis-Labs/omniasr-ctc-300m-forced-aligner) (Apache-2.0, revision `3bf7ccf2`), not placed by hand.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.

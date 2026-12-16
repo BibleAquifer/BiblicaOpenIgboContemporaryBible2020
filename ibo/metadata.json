@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "BiblicaOpenIgboContemporaryBible2020",
-"date_created": "2026-12-15",
+"date_created": "2026-12-16",
 "language": "ibo",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-15T06:48:35.599712"
+"dateCreated": "2026-12-16T12:31:43.553365"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "BiblicaOpenIgboContemporaryBible2020": {
-"timestamp": "2026-12-15T06:48:35.599712"
+"timestamp": "2026-12-16T12:31:43.553365"
 }
 }
 },
@@ -33165,7 +33165,7 @@
 },
 "audio/59JASOICB.timing.json": {
 "mimeType": "text/json",
-"size": 20105,
+"size": 21806,
 "scope": {
 "JAS": []
 }
